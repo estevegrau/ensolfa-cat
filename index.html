@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EnSolFa · Gestió musical per a colles</title>
+<meta name="description" content="EnSolFa: l'app per a colles de grallers i grups musicals. Partitures, particel·les, àudios, llistes i calendari del grup, sempre al dia al mòbil, la tauleta o l'iPad.">
+<link rel="icon" href="logo.png">
+<style>
+  :root { --groc:#ECB13B; --blau:#24324F; --fons:#1C1F24; --targeta:#272B32; --text:#ECEEF1; --gris:#A4AAB4; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--fons); color:var(--text); line-height:1.5; }
+  header { background:var(--groc); color:var(--blau); text-align:center; padding:14px; font-size:20px; font-weight:600; }
+  main { max-width:620px; margin:0 auto; padding:20px 16px 40px; }
+  .logo { background:#F9FAF5; border-radius:22px; padding:16px; text-align:center; }
+  .logo img { max-height:140px; max-width:100%; }
+  .lema { text-align:center; font-size:19px; margin:18px 0 4px; }
+  .card { background:var(--targeta); border:1px solid #363B44; border-radius:18px; padding:18px; margin-top:16px; }
+  h2 { margin:0 0 8px; font-size:18px; color:var(--groc); }
+  ul { padding-left:20px; margin:6px 0; }
+  a.boto { display:block; text-align:center; background:var(--groc); color:var(--blau); font-weight:700; font-size:18px;
+    padding:14px; border-radius:14px; text-decoration:none; margin-top:10px; }
+  a.sec { background:transparent; color:var(--groc); border:1px solid var(--groc); font-size:16px; }
+  .petit { color:var(--gris); font-size:13px; text-align:center; }
+  .petit a { color:var(--gris); }
+</style>
+</head>
+<body>
+<header>EnSolFa</header>
+<main>
+  <div class="logo"><img src="logo.png" alt="EnSolFa · Gestió musical integral"></div>
+  <p class="lema">Tot el repertori de la colla, al dia i a la butxaca de cada músic.</p>
+
+  <div class="card">
+    <h2>Què és EnSolFa?</h2>
+    <p>Una app pensada per a colles de grallers i grups musicals. L'administrador del grup hi posa les partitures i tothom les té al mòbil, a la tauleta o a l'iPad, sense passar fitxers per WhatsApp.</p>
+    <ul>
+      <li>Partitures generals i particel·les de cada veu.</li>
+      <li>Àudios d'assaig, també per pistes, per estudiar la teva veu.</li>
+      <li>Llistes per a cada actuació i calendari d'actes del grup.</li>
+      <li>Notes i anotacions sobre la partitura.</li>
+      <li>Els fitxers es guarden al núvol del grup (Dropbox, OneDrive o Google Drive).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Comença</h2>
+    <a class="boto" href="https://estevegrau.github.io/ensolfa-app/">Baixa l'app per a Android</a>
+    <a class="boto sec" href="https://estevegrau.github.io/ensolfa-app/web/">Obre la versió web (iPad i iPhone)</a>
+    <a class="boto sec" href="https://estevegrau.github.io/ensolfa-app/ajuda.html">Ajuda d'EnSolFa</a>
+  </div>
+
+  <p class="petit">EnSolFa · fet a Matadepera, en català.</p>
+</main>
+<script>
+  // Si algú arriba amb un codi d'invitació (ensolfa.cat/#CODI), el passem a la pàgina de l'app.
+  if (location.hash.length > 1) location.replace("https://estevegrau.github.io/ensolfa-app/" + location.hash);
+</script>
+</body>
+</html>
