@@ -21,6 +21,7 @@
   a.boto { display:block; text-align:center; background:var(--groc); color:var(--blau); font-weight:700; font-size:18px;
     padding:14px; border-radius:14px; text-decoration:none; margin-top:10px; }
   a.sec { background:transparent; color:var(--groc); border:1px solid var(--groc); font-size:16px; }
+  video { display:block; width:100%; max-width:360px; margin:10px auto 0; aspect-ratio:9/16; background:#000; border-radius:14px; }
   .petit { color:var(--gris); font-size:13px; text-align:center; }
   .petit a { color:var(--gris); }
 </style>
@@ -52,7 +53,15 @@
   <div class="card">
     <h2>Aprèn a fer-la servir</h2>
     <a class="boto" href="https://estevegrau.github.io/ensolfa-app/ajuda.html">Ajuda d'EnSolFa</a>
-    <a class="boto sec" id="tutorial" href="#" style="pointer-events:none;opacity:.6">Tutorial en vídeo (properament)</a>
+  </div>
+
+  <div class="card" id="tutorial">
+    <h2>Vídeo: visió general (mode usuari)</h2>
+    <p>En deu minuts: com s'instal·la, com t'uneixes a un grup i com et mous per l'aplicació.</p>
+    <video controls playsinline preload="none" poster="video/visio-general.jpg">
+      <source src="video/visio-general.mp4" type="video/mp4">
+      El teu navegador no pot reproduir el vídeo. <a href="video/visio-general.mp4">Obre'l directament</a>.
+    </video>
   </div>
 
   <p class="petit">EnSolFa · fet a Matadepera, en català.</p>
